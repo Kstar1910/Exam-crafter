@@ -1,0 +1,6 @@
+{
+  "name": "Exam Crafter",
+  "description": "Customized, syllabus-aligned question paper and answer key generator for school teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
